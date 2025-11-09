@@ -1,0 +1,19 @@
+{
+  "name": "chart-engine",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "astronomia": "^4.2.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "luxon": "^3.7.2",
+    "swisseph": "^0.5.17"
+  },
+  "description": ""
+}
